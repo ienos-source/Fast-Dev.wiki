@@ -6,7 +6,7 @@
 
 ### MFMailComposeViewController
 
-```
+```Swift
 class MFMailComposeViewController: UINavigationController
 ```
 
@@ -17,7 +17,7 @@ class MFMailComposeViewController: UINavigationController
 在调起之前，可以对主题、收件、正文进行预填写
 
 ### 第一步：检查用户是否已经配置发送电子邮件的邮箱
-```
+```Swift
 if !MFMailComposeViewController.canSendMail() {  
     print("Mail services are not available")
     return
@@ -28,7 +28,7 @@ if !MFMailComposeViewController.canSendMail() {
 
 ### 第二步: 配置和显示控制器
 
-```
+```Swift
 let composeVC = MFMailComposeViewController()
 /// MFMailComposeViewControllerDelegate
 composeVC.mailComposeDelegate = self
@@ -52,7 +52,7 @@ self.present(composeVC, animated: true, completion: nil)
 
 用户点击发送或取消后的代理回调
 
-```
+```Swift
 func mailComposeController(controller: MFMailComposeViewController,
                                               didFinishWithResult result: MFMailComposeResult,
                                               error: NSError?) {
