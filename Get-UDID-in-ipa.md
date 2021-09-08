@@ -1,0 +1,7 @@
+- 解压 `.ipa` 包
+- 进入 `Payload` 文件夹，找到 `xxx.app` 
+- 点击 `xxx.app` 右键显示包内容
+- 查看包里面的内容，找到名为 `embedded.mobileprovision`
+- 打开终端，cd 到 `embedded.mobileprovision` 对应的文件夹
+- 运行命令行 `security cms -D -i embedded.mobileprovision`
+- 找到 Key 为 `ProvisionedDevices` 的对应的数组，其中包括所有设备 UDID
